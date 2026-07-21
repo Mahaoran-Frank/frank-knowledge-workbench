@@ -2,7 +2,10 @@
 
 一个本地优先的 AI 知识工作台：把 PDF / Markdown 原材料、知识库对话和个人写作放在同一个三栏网页中。
 
-**[在线体验：引导式交互 Demo](https://frank-knowledge-workbench-demo.frank1020.chatgpt.site)**  ·  无需安装或 API key，不调用模型、不上传数据，用脱敏示例演示核心知识循环。
+### 在线体验
+
+- **[产品介绍与引导式 Demo](https://frank-knowledge-workbench-demo.frank1020.chatgpt.site)**：无需安装或 API key，不调用模型、不上传数据；适合先快速理解产品界面、核心流程和设计取舍。
+- **[真实模型 Demo](https://frank-knowledge-workbench-real.frank1020.chatgpt.site)**：使用脱敏示例材料和访客自己的 Gemini API key，真实运行材料选择、连续问答、来源展示和 Markdown 编辑。API key 仅保存在当前浏览器会话，并直接发送给 Google Gemini，本站不保存。
 
 > 当前状态：可运行的 MVP，用于验证“材料进入 → AI 读取 → 连续问答 → 人工编辑 → 再次取回”的知识闭环。它不是已经完成多用户、权限和云端隔离的生产级 SaaS。
 
@@ -111,6 +114,7 @@ npm run build
 
 ## 当前边界
 
+- 公开真实模型 Demo 使用内置脱敏示例材料和浏览器会话存储；它用于验证真实交互，不等同于本地完整版的私人文件系统与 Python Agent。
 - 目前是单机、单用户 MVP，没有账号、权限、多租户和云端数据隔离。
 - 会话尚未持久化，刷新或重启服务后不承诺保留聊天记录。
 - 检索先使用“模型工具调用 + 本地关键词搜索”，尚未加入 embedding、向量数据库或 rerank；只有真实 bad case 证明召回不足时才增加复杂度。
