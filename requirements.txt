@@ -1,0 +1,9 @@
+streamlit>=1.40,<2
+pymupdf>=1.24,<2
+pymupdf4llm>=0.3,<1
+pymupdf-layout>=1.28,<2
+rapidocr>=3.9,<4
+google-genai>=1.0,<2
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+python-multipart>=0.0.20,<1
